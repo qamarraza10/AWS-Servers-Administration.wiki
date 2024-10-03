@@ -16,7 +16,8 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 * chmod 700 ~/.ssh
 
 --//Edit file to add the public_key:
-* nano ~/.ssh/authorized_keys  
+* nano ~/.ssh/authorized_keys
+* cat ~/.ssh/authorized_keys
 
 --//To set the correct permissions for key file and dir:
 * chmod 600 ~/.ssh/authorized_keys
