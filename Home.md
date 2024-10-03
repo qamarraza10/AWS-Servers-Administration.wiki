@@ -4,9 +4,11 @@
 
 
 *  --//To list all the regular users
+
 awk -F: '$3 >= 1000 { print $1 }' /etc/passwd
 
-**Server side:**
+**Server Side**:
+
 sudo adduser username
 --//for user to have administrative privileges
 sudo usermod -aG wheel username  
@@ -27,7 +29,8 @@ chmod 700 ~/.ssh
 * --//run on terminal
 ssh-keygen -t rsa   
 
-* --//this is the default path created for the pub-key
+* --//this is the default path created for pub-key.
+
 /Users/your_username/.ssh/id_rsa.pub  
 
 * --//copy and share it to add in authorized keys.
