@@ -12,6 +12,7 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 * sudo usermod -aG wheel username
 * su - username
 * mkdir -p ~/.ssh
+* ls -a ~
 * chmod 700 ~/.ssh
 
 --//Edit file to add the public_key:
