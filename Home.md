@@ -31,3 +31,22 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 --//copy and share it to add in authorized keys:
 * cat ~/.ssh/id_rsa.pub
 * ssh username@public_ip_of_server
+
+----------------------------------
+
+## Optional::
+
+#### Disable Password Authentication for Additional Security
+
+1. Edit the SSH configuration file on the CentOS server (from your first laptop or MacBook): 
+* sudo nano /etc/ssh/sshd_config
+
+2. Look for these parameters in file and set them as follows: 
+* PasswordAuthentication no
+* PermitRootLogin no
+* PubkeyAuthentication yes
+
+3. Restart the SSH service for the changes to take effect:
+* sudo systemctl restart sshd
+Now, only users with valid SSH keys can log in, providing extra security for your server.
+
