@@ -11,8 +11,8 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 --//for user to have administrative privileges:
 * sudo usermod -aG wheel username
 * su - username
-* mkdir -p ~/.ssh
 * ls -a ~
+* mkdir -p ~/.ssh
 * chmod 700 ~/.ssh
 
 --//Edit file to add the public_key:
