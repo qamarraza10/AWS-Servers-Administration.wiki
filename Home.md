@@ -48,5 +48,5 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 
 3. Restart the SSH service for the changes to take effect:
 * sudo systemctl restart sshd
-Now, only users with valid SSH keys can log in, providing extra security for your server.
 
+Now, only users with valid SSH keys can log in, providing extra security for your server.
