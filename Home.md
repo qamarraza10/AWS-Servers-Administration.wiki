@@ -1,7 +1,7 @@
 
 ## SSH Access to server
 ### Creating a new user in server and SSH access from MAC Terminal:
-
+In this scenario we already have SSH access as a root user on 1 laptop and now we want to give access to a new user in another department for testing his code on our server:
 
 --//To list all the regular users:
 * awk -F: '$3 >= 1000 { print $1 }' /etc/passwd
