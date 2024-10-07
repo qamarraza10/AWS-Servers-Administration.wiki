@@ -23,6 +23,8 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 * chmod 600 ~/.ssh/authorized_keys
 * chmod 700 ~/.ssh
 
+--//Add new created user in the authorized users name list:
+* sudo nano /etc/ssh/sshd_config
 
 **User Side:**
 --//run on terminal:
@@ -36,6 +38,11 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 * ssh username@public_ip_of_server
 
 ----------------------------------
+
+## For Troubleshooting::
+--//to check the live logs e.g when ssh request is made but it's saying permission denied:
+* sudo tail -f /var/log/secure
+
 
 ## Optional::
 
