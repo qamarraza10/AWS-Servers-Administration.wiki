@@ -31,6 +31,7 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 --//this is the default path created for pub-key: /Users/your_username/.ssh/id_rsa.pub  
 
 --//copy and share it to add in authorized keys:
+* ls .ssh
 * cat ~/.ssh/id_rsa.pub
 * ssh username@public_ip_of_server
 
