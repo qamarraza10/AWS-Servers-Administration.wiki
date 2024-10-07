@@ -47,6 +47,7 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 --//To access the data base on the browser:
 * (http://localhost:8080/mysql/index.php)
 * In SecureCRT go to session manager> sessions>right click & open properties of server>port forwarding>add>name: PhPmyAdmin>local port:8080>remote port:8080
+
 Note: if not able to access, quit session and open session again after configuring the port forwarding.
 
 
