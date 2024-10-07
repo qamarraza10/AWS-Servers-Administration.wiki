@@ -1,5 +1,5 @@
 
-## SSH Access to server from MAC terminal
+## ✓ SSH Access to server from MAC terminal
 ### Creating a new user in server and SSH access from MAC Terminal:
 In this scenario we already have SSH access as a root user on 1 laptop and now we want to give access to a new user in another department for testing his code on our server:
 
@@ -40,7 +40,7 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 
 ------------------------------------------------------------------------------------------------
 
-## SSH Access to Server with SecureCRT
+## ✓SSH Access to Server with SecureCRT
 ### Creating a New User in Server and SSH Access Using VanDyke SecureCRT:  
 In this scenario, we want to provide SSH access to a new user for testing code on our server using VanDyke SecureCRT.
 
