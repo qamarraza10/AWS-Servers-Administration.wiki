@@ -39,11 +39,11 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 
 ----------------------------------
 
-## For Troubleshooting::
+### For Troubleshooting::
 --//to check the live logs e.g when ssh request is made but it's saying permission denied:
 * sudo tail -f /var/log/secure
 
-## For Port Forwarding/Tunnel::
+### For Port Forwarding/Tunnel::
 --//To access the data base on the browser:
 * (http://localhost:8080/mysql/index.php)
 * In SecureCRT go to session manager> sessions>right click & open properties of server>port forwarding>add>name: PhPmyAdmin>local port:8080>remote port:8080
@@ -51,7 +51,7 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 Note: if not able to access, quit session and open session again after configuring the port forwarding.
 
 
-## Optional::
+### Optional::
 
 #### Disable Password Authentication for Additional Security
 
