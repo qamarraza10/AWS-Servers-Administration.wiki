@@ -37,7 +37,54 @@ In this scenario we already have SSH access as a root user on 1 laptop and now w
 * cat ~/.ssh/id_rsa.pub
 * ssh username@public_ip_of_server
 
-----------------------------------
+
+------------------------------------------------------------------------------------------------
+
+## SSH Access to Server with SecureCRT
+### Creating a New User in Server and SSH Access Using VanDyke SecureCRT:  
+In this scenario, we want to provide SSH access to a new user for testing code on our server using VanDyke SecureCRT.
+
+--//To generate an SSH key pair on SecureCRT:
+* Open SecureCRT  
+* Go to **Tools > Create Public Key**  
+* Choose **RSA** as the key type  
+* Select the key length (2048 or 4096 bits recommended)  
+* Specify the location to save the private key and set a passphrase  
+* Copy the generated public key  
+
+**Server Side**:  
+* sudo adduser username  
+--//For administrative privileges:  
+* sudo usermod -aG wheel username  
+* su - username  
+* ls -a ~  
+* mkdir -p ~/.ssh  
+* chmod 700 ~/.ssh  
+
+--//Edit the file to add the public key:  
+* nano ~/.ssh/authorized_keys  
+* Paste the copied public key from SecureCRT  
+* cat ~/.ssh/authorized_keys  
+
+--//Set the correct permissions for key file and directory:  
+* chmod 600 ~/.ssh/authorized_keys  
+* chmod 700 ~/.ssh  
+
+--//Add new created user in the authorized users name list:  
+* sudo nano /etc/ssh/sshd_config  
+
+**User Side**:  
+--//Connect to the server using SecureCRT:  
+* Open SecureCRT and select **Quick Connect**  
+* Enter the server's IP address, choose **SSH2** as protocol, and enter the username  
+* Under **Public Key**, browse to select the private key file  
+* Click **Connect**  
+
+--//Copy and share the public key to be added to authorized keys:
+* ls .ssh  
+* cat ~/.ssh/id_rsa.pub  
+
+------------------------------------------------------------------------------------------------
 
 ### For Troubleshooting::
 --//to check the live logs e.g when ssh request is made but it's saying permission denied:
